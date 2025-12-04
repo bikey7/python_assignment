@@ -1,5 +1,0 @@
-full_name = input("Enter your full name: ")
-parts = full_name.split()
-first_initial = parts[0][0].upper()
-last_initial = parts[-1][0].upper()
-print("Your initials are:", first_initial + "." + last_initial)
