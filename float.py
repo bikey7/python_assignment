@@ -1,0 +1,6 @@
+number = float(input("Enter a decimal number: "))
+integer_value = int(number)
+string_value = str(number)
+print("Original float:", number)
+print("Converted to integer:", integer_value)
+print("Converted to string: \"" + string_value + "\"")
